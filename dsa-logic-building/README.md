@@ -1,4 +1,4 @@
-# Phase 2: Logic Building & DSA 🚀
+# Phase 2: Logic Building & DSA
 
 This phase focuses on problem-solving patterns that are essential for Senior Frontend Roles.
 
