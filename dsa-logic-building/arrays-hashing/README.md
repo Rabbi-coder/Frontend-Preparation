@@ -2,13 +2,13 @@
 
 **Difficulty:** Easy | **Pattern:** Hash Set
 
-### ❓ Problem
+### Problem
 
 Check if an integer array contains any duplicate value.
 `[1, 2, 3, 1]` -> `true`
 `[1, 2, 3, 4]` -> `false`
 
-### 💡 Logic
+### Logic
 
 1. Create an empty **Set** (to store unique values).
 2. Loop through the array.
@@ -16,7 +16,7 @@ Check if an integer array contains any duplicate value.
 4. If not, add it to the Set.
 5. If loop finishes, return `false`.
 
-### ⏳ Complexity
+### Complexity
 
 - **Time:** O(n) (One pass)
 - **Space:** O(n) (Storing elements in Set)
