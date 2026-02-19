@@ -2,7 +2,7 @@
 
 This phase focuses on problem-solving patterns that are essential for Senior Frontend Roles.
 
-### 🛠️ Patterns Mastered:
+### Patterns Mastered:
 
 - **Frequency Counter:** For string/array comparisons.
 - **Multiple Pointers:** For efficient searching.
